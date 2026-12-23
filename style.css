@@ -1,0 +1,163 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+    color: white;
+    background: #190c20;
+}
+
+/* BACKGROUND */
+.page {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+    background: radial-gradient(circle, #652044, #190c20);
+    transition: 1s;
+}
+
+.hidden {
+    display: none;
+}
+
+/* INTRO */
+.big-love {
+    font-size: 130px;
+    cursor: pointer;
+    filter: drop-shadow(0 0 25px #ff4d91);
+    animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    25% { transform: scale(1.2); }
+    50% { transform: scale(1); }
+    75% { transform: scale(1.25); }
+}
+
+.intro-text {
+    margin-top: 30px;
+    letter-spacing: 3px;
+    font-size: 15px;
+}
+
+.hint {
+    margin-top: 15px;
+    opacity: .7;
+    font-size: 12px;
+}
+
+/* BIRTHDAY */
+.title {
+    font-size: 35px;
+    color: #ff9fc5;
+    text-shadow: 0 0 15px #ff4d91;
+    animation: muncul 1.5s ease;
+}
+
+.cake {
+    font-size: 85px;
+    margin: 20px;
+    animation: beat 2s infinite;
+}
+
+.description {
+    max-width: 380px;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 15px 0;
+}
+
+/* BUTTON */
+.btn {
+    padding: 14px 35px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 30px;
+    color: #e84378;
+    background: white;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff4d91;
+    transition: .3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #ffe1eb;
+}
+
+/* PESAN CINTA */
+.message-box {
+    max-width: 400px;
+    padding: 30px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,.1);
+    border: 1px solid #ffffff50;
+    backdrop-filter: blur(12px);
+    animation: muncul 1s ease;
+}
+
+.message-box h1 {
+    color: #ff9fc5;
+    margin-bottom: 20px;
+}
+
+.message-box p {
+    font-size: 15px;
+    line-height: 2;
+}
+
+.flowers {
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+/* ANIMASI */
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* LOVE BERTERBANGAN */
+.float {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    animation: terbang 6s linear forwards;
+    z-index: 9;
+}
+
+@keyframes terbang {
+    0% {
+        transform: translateY(0) rotate(0);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 10;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
